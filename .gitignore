@@ -22,3 +22,39 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+.....
+# RAZORPAY_KEY_ID=your_key_id_here
+# RAZORPAY_KEY_SECRET=your_key_secret_here
+# MONGODB_URI=your_mongodb_connection_string
+# JWT_SECRET=your_jwt_secret
+
+
+
+
+
+JWT_SECRET=3565049615807154f8ee2850d52d6c3897604df2ed8a8011d88208e3891f810f
+# MONGODB_URI="mongodb://127.0.0.1:27017/doctor"
+# mongodb+srv://root:12345@cluster0.dalefmk.mongodb.net/doctor
+
+# MONGODB_URI="mongodb+srv://root:12345@cluster0.dalefmk.mongodb.net/doctor"
+
+ MONGODB_URI="mongodb://127.0.0.1:27017/doctors"
+
+#  RAZORPAY_KEY_ID=rzp_test_qUmhUFElBiSNIs
+#  RAZORPAY_KEY_SECRET=wsBV1ts8yJPld9JktATIdOiSNEXT_PUBLIC_RAZORPAY_KEY_ID=rzp_test_qUmhUFElBiSNIs
+
+### PORT=8080
+### MONGO_URI=mongodb+srv://admin:admin2026@cluster0.0tqgxxy.mongodb.net/myDatabase?appName=Cluster0
+
+RAZORPAY_KEY_ID=rzp_test_qUmhUFElBiSNIs
+RAZORPAY_KEY_SECRET=wsBV1ts8yJPld9JktATIdOiS
+
+OPENAI_API_KEY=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
+
+# MONGODB_URI="mongodb://127.0.0.1:27017/doctor"
+
+
+EMAIL_USER=jainpriya7583@gmail.com
+EMAIL_PASS=pqmp vsss xrtv vowd  # The 16-char App Password (no spaces)

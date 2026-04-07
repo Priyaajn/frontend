@@ -14,7 +14,7 @@ const AIAssistant = () => {
     const fetchHistory = async () => {
       try {
         const res = await axios.get(
-          "http://localhost:4000/api/ai/history?userId=guest"
+          "https://backend-6z41.onrender.com"
         );
 
         const formatted = res.data.flatMap((chat) => [
@@ -47,7 +47,7 @@ const AIAssistant = () => {
 
     try {
       const res = await axios.post(
-        "http://localhost:4000/api/ai/chat",
+        "https://backend-6z41.onrender.com",
         {
           message: input,
           userId: "guest" // IMPORTANT

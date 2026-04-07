@@ -7,7 +7,7 @@ export const AppContext = createContext();
 const AppContextProvider = (props) => {
 
   const currencySymbol = "₹";
-  const backendUrl = "http://localhost:4000";
+  const backendUrl = "https://backend-6z41.onrender.com";
 
   const [doctors, setDoctors] = useState([]);
   const [token, setToken] = useState(localStorage.getItem("token") || "");

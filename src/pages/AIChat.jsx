@@ -13,7 +13,7 @@ const AIChat = () => {
 
     try {
       const res = await axios.post(
-        "http://localhost:4000/api/ai/chat",
+        "https://backend-6z41.onrender.com",
         {
           message: input,
         }
